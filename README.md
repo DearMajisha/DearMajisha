@@ -42,6 +42,10 @@
 
 <br><br>
 
+<img src="https://cdn.discordapp.com/attachments/1561123325365715044/1579993535522930760/26aa3b6f2908ab39a030b8157aa7ada8.gif?ex=6b19db25&is=6b1889a5&hm=b37e00ae59233e8078f75f9166f7125495c46c70a0b8c4248a72a1576673e0d8&" width="100">
+
+<br><br>
+
 <!-- ========== SECOND GIF ========== -->
 
 <img src="https://media.discordapp.net/attachments/1561123325365715044/1579687807801106442/Untitled5536-20250822220304.png?ex=6b18be6a&is=6b176cea&hm=56418606dfb0e9ae93e875a19f598b779ab65ee789d555a4ca6dd9fe4c792280&format=webp&quality=lossless" width="100%">
@@ -52,6 +56,6 @@
 
 <br>
 
-<sub><i>Why am I So Angry ?</i></sub>
+<sub><i>IT LOVES / IT LOVES ME NOT</i></sub>
 
 <br>
