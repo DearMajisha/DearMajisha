@@ -21,11 +21,11 @@
 
 <!-- ========== ABOUT ME ========== -->
 
-<img src="https://i.imgur.com/JHpOe1V.jpg" width="15">
+<img src="https://i.ibb.co/wLnYPZj/IMG-5007.gif" width="20">
 &nbsp;
-<b>(╥ᆺ╥;)</b>
+<b> (╥ᆺ╥;) </b>
 &nbsp;
-<img src="https://i.imgur.com/4GFtvQz.jpg" width="15">
+<img src="https://i.ibb.co/sgJFJhP/IMG-4986.gif" width="20">
 
 <br><br>
 
