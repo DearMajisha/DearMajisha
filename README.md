@@ -21,11 +21,11 @@
 
 <!-- ========== ABOUT ME ========== -->
 
-<img src="https://i.ibb.co/wLnYPZj/IMG-5007.gif" width="20">
+<img src="https://i.ibb.co/sbBcCdv/IMG-4987.gif" width="20">
 &nbsp;
 <b> (╥ᆺ╥;) </b>
 &nbsp;
-<img src="https://i.ibb.co/sgJFJhP/IMG-4986.gif" width="20">
+<img src="https://i.ibb.co/cLz4qMT/IMG-6737.gif" width="20">
 
 <br><br>
 
@@ -50,3 +50,7 @@
 <!-- ========== FOOTER ========== -->
 
 <sub><i>Why am I So Angry ?</i></sub>
+
+<br>
+
+<img src="https://i.ibb.co/4WkzB6r/IMG-6433.gif" width="20">
