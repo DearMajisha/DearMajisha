@@ -1,3 +1,4 @@
+<br>
 
 <!-- ========== TOP BANNER ========== -->
 
@@ -49,8 +50,8 @@
 
 <!-- ========== FOOTER ========== -->
 
+<br>
+
 <sub><i>Why am I So Angry ?</i></sub>
 
 <br>
-
-<img src="https://i.ibb.co/4WkzB6r/IMG-6433.gif" width="20">
