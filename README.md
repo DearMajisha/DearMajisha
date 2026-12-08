@@ -21,7 +21,7 @@
 
 <!-- ========== ABOUT ME ========== -->
 
-<img src="https://i.ibb.co/sbBcCdv/IMG-4987.gif" width="20">
+<img src="https://files.catbox.moe/u2pe4x.gif" width="20">
 &nbsp;
 <b> (╥ᆺ╥;) </b>
 &nbsp;
