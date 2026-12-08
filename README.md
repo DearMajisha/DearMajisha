@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**DearMajisha/DearMajisha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ========== TOP BANNER ========== -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://media.discordapp.net/attachments/1561123325365715044/1579686212095053904/Untitled5536-20250822220248.png?ex=6b18bcee&is=6b176b6e&hm=6aabd54b7309218b324b18e37aa1af3b67ad981bb402ad9617256d62e3649c7d&format=webp&quality=lossless&width=640&height=158" wwidth="100%">
+
+<br><br>
+
+<!-- ========== FIRST GIF ========== -->
+
+<img src="https://media.discordapp.net/attachments/1561123325365715044/1579686468618559609/145_sin_titulo_20261207192754.png?ex=6b18bd2b&is=6b176bab&hm=c6e9321be58909bad9587c524f62bf77e14ba5dc4c466915dac3bc3df7aabf8e&format=webp&quality=lossless&width=1024&height=578" width="500">
+
+<br>
+
+<!-- ========== QUOTE ========== -->
+
+<sub><i>"D𝗲𝗲𝗽 ᑯ𝛐ωղ, I b͜𝗲ℓı𝗲𝘃𝗲 ყ𝛐υֹׅ 𝗸ղ𝛐ω ყ𝛐υֹׅ'𝗋𝗲 ⍺ ო𝛐ղꜱ𝗍𝗲𝗋 𝗍𝛐𝛐."</i></sub>
+
+<br><br>
+
+<!-- ========== ABOUT ME ========== -->
+
+<img src="https://i.imgur.com/JHpOe1V.jpg" width="15">
+&nbsp;
+<b>(╥ᆺ╥;)</b>
+&nbsp;
+<img src="https://i.imgur.com/4GFtvQz.jpg" width="15">
+
+<br><br>
+
+𓆩 𝐉𝐩, 𝐌𝐚𝐣𝐢𝐬𝐡𝐚, 𝐂𝐫𝐢𝐦𝐢𝐧𝐚𝐥 𝐧 𝐒𝐢𝐧𝐚𝐭𝐫𝐚 𓆪
+
+𝟏𝟖　·　𝐀𝐫𝐭𝐢𝐬𝐭　·　𝐓𝐁𝐁 𝐊𝐢𝐧
+
+<br>
+
+<a href="https://majishan.straw.page/">Strawpage</a>
+&nbsp; · &nbsp;
+<a href="https://x.com/4Banyako">Twitter</a> · &nbsp; <a href="https://pin.it/6iZ1V8yl0">Pinterest</a>
+
+<br><br>
+
+<!-- ========== SECOND GIF ========== -->
+
+<img src="https://media.discordapp.net/attachments/1561123325365715044/1579687807801106442/Untitled5536-20250822220304.png?ex=6b18be6a&is=6b176cea&hm=56418606dfb0e9ae93e875a19f598b779ab65ee789d555a4ca6dd9fe4c792280&format=webp&quality=lossless" width="100%">
+
+<br><br>
+
+<!-- ========== FOOTER ========== -->
+
+<sub><i>Why am I So Angry ?</i></sub>
