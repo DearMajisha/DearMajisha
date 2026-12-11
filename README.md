@@ -48,17 +48,17 @@
 
 <!-- ========== SECOND GIF ========== -->
 
-<img src="https://media.discordapp.net/attachments/1561123325365715044/1579687807801106442/Untitled5536-20250822220304.png?ex=6b18be6a&is=6b176cea&hm=56418606dfb0e9ae93e875a19f598b779ab65ee789d555a4ca6dd9fe4c792280&format=webp&quality=lossless" width="100%">
-
-<br><br>
-
-<!-- ========== FOOTER ========== -->
-
 <a href="https://github.com/DearMajisha/DNI">DNI</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/DearMajisha/BYI">BYI</a>
 
 <br>
+
+<img src="https://media.discordapp.net/attachments/1561123325365715044/1579687807801106442/Untitled5536-20250822220304.png?ex=6b18be6a&is=6b176cea&hm=56418606dfb0e9ae93e875a19f598b779ab65ee789d555a4ca6dd9fe4c792280&format=webp&quality=lossless" width="100%">
+
+<br><br>
+
+<!-- ========== FOOTER ========== -->
 
 <sub><i>IT LOVES / IT LOVES ME NOT</i></sub>
 
