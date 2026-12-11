@@ -54,6 +54,10 @@
 
 <!-- ========== FOOTER ========== -->
 
+<a href="https://github.com/DearMajisha/DNI">DNI</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/DearMajisha/BYI">BYI</a>
+
 <br>
 
 <sub><i>IT LOVES / IT LOVES ME NOT</i></sub>
