@@ -38,7 +38,7 @@
 
 <a href="https://majishan.straw.page/">Strawpage</a>
 &nbsp; · &nbsp;
-<a href="https://x.com/4Banyako">Twitter</a> · &nbsp; <a href="https://pin.it/6iZ1V8yl0">Pinterest</a>
+<a href="https://x.com/4Banyako">Twitter</a>
 
 <br><br>
 
