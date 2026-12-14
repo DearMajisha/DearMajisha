@@ -10,7 +10,7 @@
 
 <!-- ========== FIRST GIF ========== -->
 
-<img src="https://media.discordapp.net/attachments/1561123325365715044/1579686468618559609/145_sin_titulo_20261207192754.png?ex=6b18bd2b&is=6b176bab&hm=c6e9321be58909bad9587c524f62bf77e14ba5dc4c466915dac3bc3df7aabf8e&format=webp&quality=lossless&width=1024&height=578" width="500">
+<img src="https://cdn.discordapp.com/attachments/1296160195730215035/1582085289462071446/42f5248b-7199-4fc6-b2bd-3d71378a1df1.png?ex=6b21773e&is=6b2025be&hm=05e5ec6421fa45e61207fcfe608a3d494dfa5599f6959f4a2366ab8b5c3fbfbf" width="500">
 
 <br>
 
