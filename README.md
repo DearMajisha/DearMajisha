@@ -55,7 +55,7 @@
 
 <br>
 
-<img src="https://web.archive.org/web/20091021124456/http://geocities.com/field2ca/animatedgifs.html" width="100%">
+<img src="https://i.pinimg.com/originals/26/aa/3b/26aa3b6f2908ab39a030b8157aa7ada8.gif" width="20%">
 
 <br><br>
 
