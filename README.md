@@ -11,7 +11,7 @@
 
 <!-- ========== FIRST GIF ========== -->
 
-<img src="https://cdn.discordapp.com/attachments/1296160195730215035/1582085289462071446/42f5248b-7199-4fc6-b2bd-3d71378a1df1.png?ex=6b21773e&is=6b2025be&hm=05e5ec6421fa45e61207fcfe608a3d494dfa5599f6959f4a2366ab8b5c3fbfbf" width="500">
+<img src="https://cdn.discordapp.com/attachments/1296160195730215035/1582085289462071446/42f5248b-7199-4fc6-b2bd-3d71378a1df1.png?ex=6b29603e&is=6b280ebe&hm=10d383ad9a10e187908ddcd6c30a769859438d30613aa62de22557974e60c06f&" width="500">
 
 <br>
 
