@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://media.discordapp.net/attachments/1296160195730215035/1583080138218934293/Untitled5536-20250822220248.png?ex=6b2515c5&is=6b23c445&hm=9930142f8ae8da93529f9ead34f98f81d11db1e5e062f3e1d588d850e688d009&format=webp&quality=lossless" width="90%">
+<img src="https://media.discordapp.net/attachments/1296160195730215035/1583080138218934293/Untitled5536-20250822220248.png?ex=6b2da785&is=6b2c5605&hm=732d733dd6c34aedcfbd441a5175f426c49e399321ae7925018f777a4973b716&format=webp&quality=lossless" width="90%">
 
 
 <br><br>
@@ -56,7 +56,7 @@
 
 <br>
 
-<img src="https://media.discordapp.net/attachments/1296160195730215035/1583080138676109453/Untitled5536-20250822220304.png?ex=6b2515c5&is=6b23c445&hm=c85887bc4a2d6e9593f0f6750a8ef867a6acbe2b5d9876551828c7d44213f92d&format=webp&quality=lossless" width="90%">
+<img src="https://media.discordapp.net/attachments/1296160195730215035/1583080138676109453/Untitled5536-20250822220304.png?ex=6b2da785&is=6b2c5605&hm=a56c187401c7fd757d77351c3191e35e4acbf10ce5d7b63aa23b9b8214ce70a5&format=webp&quality=lossless" width="90%">
 
 <br><br>
 
